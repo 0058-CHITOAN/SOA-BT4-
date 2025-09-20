@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "6vK0v6AvcYwl8UGFfC7FqabbNLwrqyXC85e+n/UE2Vw=",
+  "Source": "HelloWord",
+  "BasePath": "_content/HelloWord",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

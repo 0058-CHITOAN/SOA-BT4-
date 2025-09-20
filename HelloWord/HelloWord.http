@@ -1,0 +1,6 @@
+@HelloWord_HostAddress = http://localhost:5239
+
+GET {{HelloWord_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
